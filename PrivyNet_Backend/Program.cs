@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using PrivyNet_Backend.Data;
+using PrivyNet_Backend.Hubs;
 using PrivyNet_Backend.Services;
 using System;
 using System.Text;
